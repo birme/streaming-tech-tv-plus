@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  /* Streaming Tech branded dark palette */
+  --color-bg-primary: #0A0E14;
+  --color-bg-secondary: #111820;
+  --color-bg-tertiary: #1A222D;
+  --color-bg-hover: #222C3A;
+
+  --color-text-primary: #E8ECF0;
+  --color-text-secondary: #8B98A8;
+  --color-text-tertiary: #5A6A7A;
+
+  /* Streaming Tech teal: #1e81a0 */
+  --color-accent-primary: #1e81a0;
+  --color-accent-hover: #2a9ab8;
+  --color-accent-subtle: #0e2a36;
+
+  --color-success: #34D399;
+  --color-warning: #FBBF24;
+  --color-error: #F87171;
+
+  --color-border-subtle: #1e2a36;
+  --color-border-focus: #1e81a0;
+}
+
+/* Custom scrollbar for dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border-subtle);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-tertiary);
+}
+
+/* Focus ring utility */
+*:focus-visible {
+  outline: 2px solid var(--color-border-focus);
+  outline-offset: 2px;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+}
+
+/* Hide scrollbar on horizontal scroll containers but keep functionality */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
